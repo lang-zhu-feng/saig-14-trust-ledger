@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>豚豚互助 · 公开信用规则</title>
+<style>@page{size:A4;margin:16mm}*{box-sizing:border-box}body{margin:0;color:#163b4b;background:#f2f7f7;font:15px/1.68 "Microsoft YaHei",sans-serif}main{max-width:760px;padding:28px;margin:24px auto;background:white}header,footer{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;color:#34605e;font-size:13px}header{border-bottom:2px solid #08766d;padding-bottom:10px}footer{margin-top:17px;border-top:1px solid #aacbc8;padding-top:9px}h1{font-size:28px;margin:15px 0 3px}h2{font-size:18px;margin:16px 0 4px;color:#00675e}p{margin:5px 0}aside{border-left:4px solid #008579;background:#eaf6f4;padding:10px 14px;font-size:16px}ul{padding-left:20px;margin:4px 0}li{margin-bottom:4px}a{color:#076a72}@media print{body{background:white;font-size:10.5pt}main{padding:0;margin:0}nav{display:none}}</style></head>
+<body><main><header>豚豚互助　／　武汉市青年卡 <nav><a href="http://127.0.0.1:8614/">进入本机服务</a>　<a href="本地核验.md">查看核验说明</a></nav></header>
+<h1>第 14 题 · 互评与信用规则</h1>
+<p>双击本题「启动.cmd」，在 127.0.0.1:8614 进入。个人账本从空白开始。239 笔模拟订单仅供独立验算。所有信用数据只用于本机互助。</p>
+<h2>我的分数怎样算</h2>
+<aside><b>信用分 = 四舍五入（60 × 履约率 + 8 × 收到的平均星级）</b></aside>
+<p>履约率 = 完成数 ÷（完成数 + 本人违约数）。求助人确认收到即算完成。接单后主动放弃者记一次违约。对方违约、接单前取消、进行中均不计。没有可计订单显示「—」。</p>
+<p>完成后双方各评一次，均提交后才公开给双方。每单只计对方给我的 1–5 星，等权平均，暂无有效评价时按 3.5 星。用原值相加后取整。</p>
+<h2>哪些订单暂不计分</h2>
+<p>只检测已完成双向互评的订单，时间边界均包含端点。待复核或排除时，整单从双方履约和星级中移除。</p>
+<ul><li>高频互评 · 同一对同学 7 天内第 4 单起标记，按双方都提交的时刻计算，互换角色也算。样例 T1232。</li><li>集中满星 · 同一人 10 分钟内给至少 4 位不同同学满星，标记该窗口的相关满星单。样例 T1233–T1236。</li><li>循环好评 · 24 小时内三位不同求助人依次给帮忙者满星，构成甲→乙→丙→甲，标记三单。样例 T1237–T1239。</li></ul>
+<h2>算一笔放行后的变化</h2>
+<p>本人违约 1 单、完成 3 单，共收到 12 星。当前 60 × 3/4 + 8 × 12/3 = 77 分。放行一笔收到 5 星的完成单，履约率从 75% 升至 80%，60 × 4/5 + 8 × 17/4 = 82 分。只改变这一单，其余复核结论保持不变。</p>
+<h2>误判怎样复核</h2>
+<p>在订单里点「申请复核」。复核员核查关联记录并填写理由，放行即恢复计分。排除后可补充说明再审。注册账号双方各自收到结论、理由和本人分数变化。复核员须经本机授权并回避本人订单。阈值和权重由本作品设定。</p>
+<footer><span>仅用虚拟身份 · 本地运行 · Codex 辅助开发与测试</span><span>1 / 1</span></footer></main></body></html>

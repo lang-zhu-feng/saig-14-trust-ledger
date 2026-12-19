@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'self'; img-src 'self' file: data:; style-src 'self' 'unsafe-inline' file:; script-src 'self' file:">
+<meta name="color-scheme" content="light dark"><title>豚豚互助 · 发起求助与互评</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><header><div class="wrap bar"><div class="logo"><svg viewBox="0 0 48 48" width="41" aria-hidden="true"><rect width="48" height="48" rx="15" fill="#007c74"/><path fill="#baffe0" d="M6 30Q20 6 34 18Q42 26 33 32Q24 36 18 29L12 37L12 30Z"/><circle cx="31" cy="23" r="2" fill="#123c3e"/><path d="M30 29Q34 30 36 27" fill="none" stroke="#123c3e" stroke-width="1.6"/><circle cx="36" cy="11" r="2" fill="white"/></svg>豚豚互助</div><nav id="nav"></nav><div id="people"></div></div></header>
+<main id="app" class="wrap"></main>
+<footer class="wrap"><span id="mode">信用分仅限互助场景内使用</span><button data-action="logout" id="logout" hidden>退出登录</button></footer>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div id="toast" role="status"></div>
+<script src="validation.js"></script><script src="app.js"></script>
+</body></html>
